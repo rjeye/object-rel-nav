@@ -1,0 +1,20 @@
+# Gradual warmup learning rate scheduler
+git+https://github.com/ildoonet/pytorch-gradual-warmup-lr.git
+
+# ROS dependencies (from rospypi.github.io/simple/)
+--extra-index-url https://rospypi.github.io/simple/
+rosbag
+roslz4
+
+# Utilities and visualization
+prettytable
+
+# Deep learning models and utilities
+efficientnet-pytorch
+warmup-scheduler
+diffusers
+vit-pytorch
+positional-encodings
+
+# Database
+lmdb

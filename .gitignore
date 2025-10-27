@@ -24,6 +24,8 @@ temp.ipynb
 *.npz
 #*.png
 
+!requirements_OR.txt
+
 results/
 
 # Byte-compiled / optimized / DLL files

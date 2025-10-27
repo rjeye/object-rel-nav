@@ -32,6 +32,9 @@ git clone https://github.com/facebookresearch/habitat-lab.git
 cd habitat-lab/
 git checkout v0.2.4
 pip install -e habitat-lab
+
+# instal object-react/vint requirements
+pip install -r requirements_OR.txt
 ```
 </details>
 
@@ -48,7 +51,27 @@ In `./data/`, sym link the following downloads as subdirs: `hm3d v0.2`, `instanc
   - **hm3d-val-semantic-annots-v0.2.tar** (2.0G) - [Download](https://api.matterport.com/resources/habitat/hm3d-val-semantic-annots-v0.2.tar)
   - **hm3d-val-semantic-configs-v0.2.tar** (40K) - [Download](https://api.matterport.com/resources/habitat/hm3d-val-semantic-configs-v0.2.tar)
 
-  These downloaded `hm3d-val*` can be extracted to `./data/hm3d_v0.2/val/`
+  These downloaded `hm3d-val*` can be extracted to `./data/hm3d_v0.2/`
+
+  Run the following script to finally prepare the HM3D val data
+  ```bash
+  bash scripts/data_preproc/prep_merge_hm3d_val.sh
+  ```
+
+  The final structure should look like:
+  ```
+  ./data/hm3d_v0.2/val/
+    ├── hm3d_annotated_val_basis.scene_dataset_config.json
+    ├── 00009-vLpv2VX547B/
+    │   ├── vLpv2VX547B.basis.glb
+    │   ├── vLpv2VX547B.basis.navmesh
+    │   ├── vLpv2VX547B.semantic.glb
+    │   └── vLpv2VX547B.semantic.txt
+    ├── 00800-TEEsavR23oF/
+    │   ├── ...
+    └── [98 more scene folders]
+    ```
+
 
 
 - Download official `InstanceImageNav` challenge dataset from [here](https://dl.fbaipublicfiles.com/habitat/data/datasets/imagenav/hm3d/v3/instance_imagenav_hm3d_v3.zip) (Direct Link | ~512 mb)
