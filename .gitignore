@@ -24,7 +24,8 @@ temp.ipynb
 *.npz
 #*.png
 
-!requirements_OR.txt
+!resources/*.txt
+
 
 results/
 

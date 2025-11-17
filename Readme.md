@@ -19,7 +19,7 @@ mamba install pip numpy matplotlib pytorch torchvision pytorch-cuda=11.8 opencv=
 
 mamba install -c conda-forge ultralytics
 
-mamba install -c conda-forge tyro faiss-gpu scikit-image ipykernel spatialmath-python gdown utm seaborn wandb kaggle yacs
+conda install -c conda-forge tyro faiss-gpu scikit-image ipykernel spatialmath-python gdown utm seaborn wandb kaggle yacs
 
 # setup git submodule (for objectreact controller)
 git clone https://github.com/oravus/object-rel-nav.git
@@ -33,8 +33,8 @@ cd habitat-lab/
 git checkout v0.2.4
 pip install -e habitat-lab
 
-# instal object-react/vint requirements
-pip install -r requirements_OR.txt
+# install object-react/vint requirements
+pip install -r resources/requirements_OR.txt
 ```
 </details>
 
